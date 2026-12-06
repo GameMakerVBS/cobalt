@@ -1,0 +1,1 @@
+export const env={"WEB_DEFAULT_API":"http://localhost:9000/","WEB_HOST":"localhost"}
