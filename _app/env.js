@@ -1,1 +1,1 @@
-export const env={"WEB_DEFAULT_API":"http://localhost:9000/","WEB_HOST":"localhost"}
+export const env={"WEB_DEFAULT_API":"https://cobalt-production-91e1dd45.up.railway.app/","WEB_HOST":"gamemakervbs.github.io"}
